@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    nav {
+        background-image: url(min.jpg);
+        background-size: cover;
+        background-repeat: none;
+        color: white;
+        padding-bottom: 800px;
+        position: relative;
+    }
+
+    nav h1 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 50px;
+    }
+
+    .container {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    .flex {
+        display: flex;
+    }
+
+    .navbar .flex {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu ul li {
+        display: inline;
+        margin-left: 10px;
+    }
+
+    .flex {
+        display: flex;
+        gap: 30px;
+    }
+
+    .service {
+        background-color: grey;
+        text-align: center;
+        padding: 50px 200px;
+    }
+
+    .container {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .service .flex {
+        justify-content: space-between;
+    }
+
+    .recent-work {
+        text-align: center;
+    }
+
+    .work-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .work-gallery img {
+        margin-left: 250px;
+        width: 20%;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="navbar">
+                <div class="flex">
+                    <strong>protofolio</strong>
+                    <div class="menu">
+                        <ul>
+                            <li>Home</li>
+                            <li>About</li>
+                            <li>Service</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <h1 style="text-align: center;">I am Web Designer</h1>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <div class="container">
+                <div class="flex">
+                    <div style="width: 50%;">
+                        <img src="lonceng.png" width="350px">
+                    </div>
+                    <div style="width: 50%;">
+                        <div class="flex">
+                            <p>about</p>
+                            <p>skills</p>
+                        </div>
+
+                        <h3>HI THERE I'M MUHAMAD REFAN</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, laborum adipisci ex eveniet
+                            quam,
+                            at est fuga officia dignissimos provident quos.
+                            Qui, veniam? Iste adipisci laudantium ducimus eaque, sint consequuntur.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint eaque impedit veniam porro
+                            quisquam! Minus fuga voluptates recusandae,
+                            velit earum unde minima quibusdam! Aliquam ad animi quis dignissimos quia iusto, odio
+                            excepturi
+                            mollitia consequatur eaque.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service">
+            <h1>MY SERVICE</h1>
+
+            <div class="flex">
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+
+            </div>
+            <div class="flex">
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+                <div>
+                    <img src="lonceng.png" width="60px">
+                    <p>Developments</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="recent-work">
+            <h2>RECENT WORK</h2>
+            <p>LATEST PROJECT</p>
+            <div class="work-gallery">
+                <img src="lonceng.png">
+                <img src="lonceng.png">
+                <img src="lonceng.png">
+                <img src="lonceng.png">
+                <img src="lonceng.png">
+                <img src="lonceng.png">
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
